@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos - Johan Brun, pentester web senior &amp; fondateur d'Asymis</title>
+<meta name="description" content="Johan Brun, pentester web senior et fondateur d'Asymis : 10 ans de développement, plusieurs années de sécurité offensive web. Un audit sécurité mené par un ancien développeur, à Nantes et en Loire-Atlantique.">
+<link rel="canonical" href="https://asymis.fr/a-propos/">
+<meta name="theme-color" content="#1c1611">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Asymis">
+<meta property="og:title" content="À propos - Johan Brun, pentester web senior &amp; fondateur d'Asymis">
+<meta property="og:description" content="10 ans de développement, plusieurs années d'offensif : la double expérience de Johan Brun pour faire de la sécurité une composante intégrée, pas un frein.">
+<meta property="og:url" content="https://asymis.fr/a-propos/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+
+<style>
+/* ===== Page À propos ===== */
+.about-hero{
+  display:grid;grid-template-columns:1fr 1.3fr;
+  border-bottom:1px solid var(--ink);
+}
+.about-portrait{
+  border-right:1px solid var(--ink);
+  padding:32px;
+  display:flex;flex-direction:column;gap:20px;
+}
+.about-portrait figure{margin:0;flex:1;display:flex;flex-direction:column;gap:12px}
+.about-portrait img{
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+}
+.about-portrait figcaption{
+  font:500 11px 'Chakra Petch',monospace;color:rgba(28,22,17,.5);
+}
+.about-bio{padding:52px 56px}
+.about-bio .eyebrow-name{
+  font:500 12px 'Chakra Petch',sans-serif;letter-spacing:.08em;text-transform:uppercase;
+  color:rgba(28,22,17,.5);margin-bottom:24px;
+}
+.about-bio h1{
+  font-weight:600;font-size:clamp(34px,4.5vw,46px);line-height:1.05;letter-spacing:-.025em;
+  margin:0 0 22px;
+}
+.about-bio p{
+  font-size:17px;line-height:1.65;color:rgba(28,22,17,.7);margin:0 0 16px;
+}
+.about-bio p:last-child{margin:0}
+.about-bio strong{font-family:'Chakra Petch',sans-serif;font-weight:600;color:var(--ink)}
+
+/* Repères */
+.reperes{border-bottom:1px solid var(--ink)}
+.reperes-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+}
+.stat{
+  padding:26px 56px;
+  border-top:1px solid var(--rule);border-right:1px solid var(--rule);
+}
+.stat:nth-child(3n){border-right:none}
+.stat-n{
+  font:600 40px 'Chakra Petch',sans-serif;letter-spacing:-.03em;
+}
+.stat-n em{font-style:italic}
+.stat-l{
+  font:400 14px/1.5 'Instrument Sans',sans-serif;color:rgba(28,22,17,.6);margin-top:4px;
+}
+
+/* CTA claire « Faisons connaissance ! » */
+.about-cta{
+  display:grid;grid-template-columns:2fr 1fr;
+  border-bottom:1px solid var(--ink);
+}
+.about-cta-lead{padding:52px 56px;border-right:1px solid var(--ink)}
+.about-cta-lead h2{
+  font-weight:600;font-size:clamp(30px,4vw,40px);line-height:1.05;letter-spacing:-.025em;margin:0;
+}
+.about-cta-action{padding:52px 56px;display:flex;align-items:center}
+
+@media (max-width:820px){
+  .about-hero{grid-template-columns:1fr}
+  .about-portrait{border-right:none;border-bottom:1px solid var(--rule);padding:24px}
+  .about-bio{padding:40px 24px}
+  .reperes-grid{grid-template-columns:1fr}
+  .stat{border-right:none;padding:24px}
+  .about-cta{grid-template-columns:1fr}
+  .about-cta-lead{border-right:none;border-bottom:1px solid var(--rule);padding:40px 24px}
+  .about-cta-action{padding:32px 24px}
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://asymis.fr/a-propos/#aboutpage",
+      "url": "https://asymis.fr/a-propos/",
+      "name": "À propos - Johan Brun, pentester web senior & fondateur d'Asymis",
+      "description": "Johan Brun, pentester web senior et fondateur d'Asymis : 10 ans de développement, plusieurs années de sécurité offensive web.",
+      "inLanguage": "fr-FR",
+      "isPartOf": { "@type": "WebSite", "name": "Asymis", "url": "https://asymis.fr" },
+      "about": { "@id": "https://asymis.fr/#johan-brun" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://asymis.fr/#johan-brun",
+      "name": "Johan Brun",
+      "jobTitle": "Pentester web senior",
+      "description": "Pentester web senior et ancien développeur : 10 ans de développement web et plusieurs années de sécurité offensive.",
+      "worksFor": {
+        "@type": "ProfessionalService",
+        "name": "Asymis",
+        "url": "https://asymis.fr",
+        "identifier": { "@type": "PropertyValue", "propertyID": "SIRET", "value": "939 113 460 00017" }
+      },
+      "founder": {
+        "@type": "ProfessionalService",
+        "name": "Asymis",
+        "url": "https://asymis.fr"
+      },
+      "knowsAbout": ["Pentest web", "Sécurité applicative", "AppSec", "Sécurité offensive web", "Bug bounty", "Écosystème JavaScript"],
+      "address": { "@type": "PostalAddress", "addressLocality": "Nantes", "addressRegion": "Loire-Atlantique", "addressCountry": "FR" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://asymis.fr/" },
+        { "@type": "ListItem", "position": 2, "name": "À propos", "item": "https://asymis.fr/a-propos/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<!-- ============================= NAV ============================= -->
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">Asymis</a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="nav-menu" aria-label="Navigation principale">
+      <a href="/prestations/">Prestations</a>
+      <a href="/methode/">Méthode</a>
+      <a href="/a-propos/">À propos</a>
+      <a class="nav-cta" href="/contact/">Prendre RDV →</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================= FIL D'ARIANE ============================= -->
+  <nav class="breadcrumb" aria-label="Fil d'Ariane">
+    <a href="/">Accueil</a> / <span class="here">À propos</span>
+  </nav>
+
+  <!-- ============================= HERO / PRÉSENTATION ============================= -->
+  <section class="about-hero">
+    <div class="about-portrait">
+      <figure>
+        <img src="/public/pic.jpeg" alt="Portrait de Johan Brun, pentester web senior">
+        <figcaption>Johan Brun - pentester web senior</figcaption>
+      </figure>
+    </div>
+    <div class="about-bio">
+      <p class="eyebrow-name">Johan Brun</p>
+      <h1>10&nbsp;ans de dév, des années de Cybersécurité.</h1>
+      <p>Avant de faire la sécurité mon métier, j'ai vécu les contraintes des développeurs (délais serrés, dette technique, régressions) et les enjeux des porteurs de projet dans les petites ou grandes structures.<br>Cette double expérience me permet de faire de la sécurité une <strong>composante intégrée</strong>, pas un frein.</p>
+      <p>Asymis est né d'une conviction&nbsp;: tout le monde a le droit de créer une entreprise et des projets web sans craindre les menaces numériques. Tout le monde a le droit d'avoir ses données personnelles protégées.</p>
+      <p>Habitué au code, je peux également mener un audit sur le code de votre application web afin de vous réaliser une analyse exhaustive d'un point de vue sécurité, en particulier sur les technologies de l'écosystème Javascript.</p>
+    </div>
+  </section>
+
+  <!-- ============================= REPÈRES ============================= -->
+  <section class="reperes" aria-labelledby="reperes-title">
+    <h2 class="section-title eyebrow" id="reperes-title">Quelques repères</h2>
+    <div class="reperes-grid">
+      <div class="stat">
+        <div class="stat-n">30+</div>
+        <div class="stat-l">pentests sur applications métiers et SaaS</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">10+</div>
+        <div class="stat-l">rapports de bug bounty (YesWeHack) sur des grandes plateformes web</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">2</div>
+        <div class="stat-l">certifications reconnues dans la sécurité offensive web</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">10+</div>
+        <div class="stat-l">années de développement et sécurisation du web</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">1</div>
+        <div class="stat-l">association de Cybersécurité créée sur Nantes (Nantes@Hack)&nbsp;</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n"><em>∞</em></div>
+        <div class="stat-l">conseils à donner aux équipes techniques</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CTA ============================= -->
+  <section class="about-cta">
+    <div class="about-cta-lead">
+      <h2>Faisons connaissance&nbsp;!</h2>
+    </div>
+    <div class="about-cta-action">
+      <a class="btn btn-accent btn-lg" href="/contact/">Réserver un appel <span aria-hidden="true">📞</span></a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer">
+  <div class="footer-cols">
+    <div class="footer-col">
+      <div class="footer-title">Prestations</div>
+      <a href="/prestations/pentest-web-api/">Pentest web &amp; API</a>
+      <a href="/prestations/appsec-externalisee/">AppSec externalisée SaaS</a>
+      <a href="/prestations/mid-hack/">Mid'Hack - formation</a>
+      <a href="/prestations/audit-sur-mesure/">Audit sur mesure</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-title">En savoir plus</div>
+      <a href="/methode/">Ma méthode</a>
+      <a href="/a-propos/">À propos</a>
+      <a href="/contact/">Contact / RDV</a>
+      <a href="/mentions-legales/">Mentions légales</a>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <span>Asymis - Johan BRUN · Basé à Nantes</span>
+    <span>SIRET 939 113 460 00017</span>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>

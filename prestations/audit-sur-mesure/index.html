@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit de sécurité sur mesure - périmètre atypique &amp; contexte particulier | Asymis</title>
+<meta name="description" content="Audit de sécurité sur mesure pour périmètre atypique : audit de code, audit de configuration, revue Keycloak, contrainte réglementaire ou stack particulière. Cadrage puis devis sous 48 h. Nantes, Loire-Atlantique.">
+<link rel="canonical" href="https://asymis.fr/prestations/audit-sur-mesure/">
+<meta name="theme-color" content="#1c1611">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Asymis">
+<meta property="og:title" content="Audit de sécurité sur mesure - périmètre atypique &amp; contexte particulier">
+<meta property="og:description" content="Périmètre atypique, contrainte réglementaire, stack particulière : un audit de sécurité assemblé autour de votre risque réel. Devis sous 48 h.">
+<meta property="og:url" content="https://asymis.fr/prestations/audit-sur-mesure/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+
+<style>
+  /* Carte « En bref » du hero */
+  .brief-card{border:1px solid var(--ink);width:100%}
+  .brief-head{
+    padding:13px 18px;background:var(--ink);color:var(--paper);
+    font:600 11px 'Chakra Petch',sans-serif;letter-spacing:.1em;text-transform:uppercase;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .brief-head .star{color:var(--acc)}
+  .brief-rows{padding:2px 18px}
+  .brief-row{
+    display:flex;justify-content:space-between;gap:16px;align-items:baseline;
+    padding:13px 0;border-bottom:1px solid var(--rule);
+  }
+  .brief-row:last-child{border-bottom:none}
+  .brief-row dt{font:400 13px 'Instrument Sans',sans-serif;color:rgba(28,22,17,.5)}
+  .brief-row dd{margin:0;font:600 14px 'Chakra Petch',sans-serif;text-align:right}
+  .brief-foot{
+    padding:16px 18px;background:var(--acc);border-top:1px solid var(--ink);
+    display:flex;justify-content:space-between;align-items:baseline;
+  }
+  .brief-foot dt{font:600 10px 'Chakra Petch',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+  .brief-foot dd{margin:0;font:700 16px 'Chakra Petch',sans-serif;text-align:right}
+
+  /* Grille des exemples de missions */
+  .missions{border-bottom:1px solid var(--ink)}
+  .missions-grid{display:grid;grid-template-columns:repeat(2,1fr)}
+  .mission{
+    display:grid;grid-template-columns:56px 1fr;gap:0;align-items:baseline;
+    padding:20px 48px;border-top:1px solid var(--rule);
+  }
+  .mission:nth-child(2n+1){border-right:1px solid var(--rule)}
+  .mission .arrow{font:500 13px 'Chakra Petch',sans-serif;color:var(--acc)}
+  .mission h3{font:600 17px 'Chakra Petch',sans-serif;margin:0 0 4px}
+  .mission p{font:400 14px/1.5 'Instrument Sans',sans-serif;color:rgba(28,22,17,.55);margin:0}
+
+  @media (max-width:820px){
+    .missions-grid{grid-template-columns:1fr}
+    .mission{border-right:none !important;padding-inline:24px}
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Audit de sécurité sur mesure",
+  "serviceType": "Audit de sécurité applicative sur mesure",
+  "description": "Audit de sécurité assemblé autour d'un périmètre atypique : audit de code, audit de configuration, revue de configuration Keycloak (IAM), contrainte réglementaire ou stack particulière. Cadrage du périmètre puis prestation dédiée au risque réel.",
+  "url": "https://asymis.fr/prestations/audit-sur-mesure/",
+  "provider": {
+    "@type": "ProfessionalService",
+    "name": "Asymis",
+    "founder": { "@type": "Person", "name": "Johan Brun" },
+    "url": "https://asymis.fr",
+    "address": { "@type": "PostalAddress", "addressLocality": "Nantes", "addressRegion": "Loire-Atlantique", "addressCountry": "FR" },
+    "identifier": { "@type": "PropertyValue", "propertyID": "SIRET", "value": "939 113 460 00017" }
+  },
+  "areaServed": ["Nantes", "Loire-Atlantique", "France"],
+  "offers": {
+    "@type": "Offer",
+    "description": "Sur devis - périmètre défini ensemble, format ponctuel ou récurrent, devis sous 48 h."
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://asymis.fr/" },
+    { "@type": "ListItem", "position": 2, "name": "Prestations", "item": "https://asymis.fr/prestations/" },
+    { "@type": "ListItem", "position": 3, "name": "Audit sur mesure", "item": "https://asymis.fr/prestations/audit-sur-mesure/" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<!-- ============================= NAV ============================= -->
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">Asymis</a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="nav-menu" aria-label="Navigation principale">
+      <a href="/prestations/">Prestations</a>
+      <a href="/methode/">Méthode</a>
+      <a href="/a-propos/">À propos</a>
+      <a class="nav-cta" href="/contact/">Prendre RDV →</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Sous-navigation prestations -->
+  <nav class="presta-subnav" aria-label="Prestations">
+    <a href="/prestations/pentest-web-api/"><span class="n">01</span>Pentest web &amp; API</a>
+    <a href="/prestations/appsec-externalisee/"><span class="n">02</span>AppSec externalisée</a>
+    <a href="/prestations/audit-sur-mesure/" aria-current="page"><span class="n">03</span>Audit sur mesure</a>
+    <a href="/prestations/mid-hack/"><span class="n">04</span>Mid'Hack</a>
+  </nav>
+
+  <!-- ============================= FIL D'ARIANE ============================= -->
+  <nav class="breadcrumb" aria-label="Fil d'Ariane">
+    <a href="/">Accueil</a> / <a href="/prestations/">Prestations</a> / <span class="here">Audit sur mesure</span>
+  </nav>
+
+  <!-- ============================= HERO ============================= -->
+  <section class="page-hero">
+    <div class="page-hero-lead">
+      <p class="eyebrow" style="color:var(--acc-d);margin-bottom:20px">Sur devis</p>
+      <h1>Un audit taillé pour votre contexte.</h1>
+      <p>Votre besoin ne rentre dans aucune case&nbsp;? C'est normal. Périmètre atypique, contrainte réglementaire, stack particulière&nbsp;: presque tout est possible. Cadrons ensemble le périmètre, puis j'assemble la prestation qui répond réellement à votre risque.</p>
+      <a class="btn btn-ink btn-lg" href="/contact/">Décrire mon besoin en 30 min →</a>
+    </div>
+    <aside class="page-hero-side" aria-label="En bref">
+      <dl class="brief-card">
+        <div class="brief-head"><span>En bref</span><span class="star">✳</span></div>
+        <div class="brief-rows">
+          <div class="brief-row"><dt>Périmètre</dt><dd>Défini ensemble</dd></div>
+          <div class="brief-row"><dt>Format</dt><dd>Ponctuel ou récurrent</dd></div>
+        </div>
+        <div class="brief-foot"><dt>Devis</dt><dd>Sous 48 h</dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- ============================= EXEMPLES DE MISSIONS ============================= -->
+  <section class="missions" aria-labelledby="missions-title">
+    <h2 class="section-title eyebrow" id="missions-title">Quelques exemples de missions</h2>
+    <div class="missions-grid">
+      <article class="mission">
+        <span class="arrow" aria-hidden="true">→</span>
+        <div>
+          <h3>Audit de code</h3>
+          <p>Revue de sécurité du code source, à la recherche des vulnérabilités et des mauvais patterns.</p>
+        </div>
+      </article>
+      <article class="mission">
+        <span class="arrow" aria-hidden="true">→</span>
+        <div>
+          <h3>Audit de configuration</h3>
+          <p>Durcissement de vos serveurs, conteneurs et services exposés.</p>
+        </div>
+      </article>
+      <article class="mission">
+        <span class="arrow" aria-hidden="true">→</span>
+        <div>
+          <h3>Revue de configuration Keycloak</h3>
+          <p>Realms, flows, clients et rôles : vérification de votre gestion d'identités et d'accès.</p>
+        </div>
+      </article>
+      <article class="mission">
+        <span class="arrow" aria-hidden="true">→</span>
+        <div>
+          <h3>…et le reste</h3>
+          <p>Décrivez votre contexte : si c'est de la sécurité applicative, je construis la mission autour.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================= À LIRE AUSSI ============================= -->
+  <nav class="chips" aria-label="À lire aussi">
+    <span class="chips-label">À lire aussi</span>
+    <a class="chip" href="/prestations/pentest-web-api/">Pentest web &amp; API</a>
+    <a class="chip" href="/prestations/appsec-externalisee/">AppSec externalisée SaaS</a>
+    <a class="chip" href="/prestations/mid-hack/">Mid'Hack - formation</a>
+    <a class="chip" href="/methode/">Ma méthode</a>
+  </nav>
+
+  <!-- ============================= CTA ============================= -->
+  <section class="cta">
+    <div class="cta-lead">
+      <h2>Parlez-moi de votre besoin, je m'occupe du reste.</h2>
+    </div>
+    <div class="cta-action">
+      <a class="btn btn-accent btn-lg" href="/contact/">Demander un devis →</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer">
+  <div class="footer-cols">
+    <div class="footer-col">
+      <div class="footer-title">Prestations</div>
+      <a href="/prestations/pentest-web-api/">Pentest web &amp; API</a>
+      <a href="/prestations/appsec-externalisee/">AppSec externalisée SaaS</a>
+      <a href="/prestations/mid-hack/">Mid'Hack - formation</a>
+      <a href="/prestations/audit-sur-mesure/">Audit sur mesure</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-title">En savoir plus</div>
+      <a href="/methode/">Ma méthode</a>
+      <a href="/a-propos/">À propos</a>
+      <a href="/contact/">Contact / RDV</a>
+      <a href="/mentions-legales/">Mentions légales</a>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <span>Asymis - Johan BRUN · Basé à Nantes</span>
+    <span>SIRET 939 113 460 00017</span>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>

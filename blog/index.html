@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog - pentest web &amp; sécurité applicative | Asymis</title>
+<meta name="description" content="Articles sur le pentest web, la sécurité applicative et la protection des SaaS : failles d'autorisation, cloisonnement multi-tenant, sécurité des API. Par Johan Brun, pentester web à Nantes.">
+<link rel="canonical" href="https://asymis.fr/blog/">
+<meta name="theme-color" content="#1c1611">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Asymis">
+<meta property="og:title" content="Blog - pentest web &amp; sécurité applicative | Asymis">
+<meta property="og:description" content="Articles sur le pentest web, la sécurité applicative et la protection des SaaS : failles d'autorisation, multi-tenant, sécurité des API.">
+<meta property="og:url" content="https://asymis.fr/blog/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+
+<style>
+/* ============================= BLOG ============================= */
+.blog-head{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;
+  padding:48px 48px 32px;border-bottom:1px solid var(--ink);
+}
+.blog-head h1{
+  font-weight:600;font-size:clamp(36px,5vw,54px);line-height:1;letter-spacing:-.03em;margin:0;
+  max-width:640px;
+}
+.blog-filters{display:flex;gap:10px;flex-wrap:wrap;font:500 13px 'Chakra Petch',sans-serif}
+.blog-filters .filter{padding:8px 14px;border:1px solid var(--rule);color:var(--ink)}
+.blog-filters .filter.is-active{background:var(--ink);color:var(--paper2);border-color:var(--ink)}
+.blog-filters a.filter:hover{border-color:var(--ink)}
+
+/* Article à la une */
+.blog-featured{
+  display:grid;grid-template-columns:1.4fr 1fr;
+  border-bottom:1px solid var(--ink);
+}
+.blog-featured-media{
+  border-right:1px solid var(--ink);min-height:260px;
+  display:flex;align-items:flex-end;padding:20px;
+  background:repeating-linear-gradient(45deg,#ece7dc,#ece7dc 12px,#e3ddd0 12px,#e3ddd0 24px);
+}
+.blog-featured-media span{font:500 11px 'Chakra Petch',monospace;color:rgba(28,22,17,.5)}
+.blog-featured-body{
+  padding:40px 48px;display:flex;flex-direction:column;justify-content:center;
+}
+.blog-cat{
+  font:500 12px 'Chakra Petch',sans-serif;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--acc-d);margin-bottom:14px;
+}
+.blog-featured-body h2{
+  font-weight:600;font-size:clamp(24px,3vw,30px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;
+}
+.blog-featured-body h2 a:hover{color:var(--acc-d)}
+.blog-featured-body p{
+  font:400 16px/1.6 'Instrument Sans',sans-serif;color:rgba(28,22,17,.65);margin:0 0 18px;
+}
+.blog-meta{font:500 13px 'Chakra Petch',sans-serif;color:rgba(28,22,17,.5)}
+
+/* Grille d'articles */
+.blog-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  border-bottom:1px solid var(--ink);
+}
+.blog-card{padding:28px 28px 56px;border-right:1px solid var(--rule)}
+.blog-grid .blog-card:last-child{border-right:none}
+.blog-card-media{
+  height:120px;margin-bottom:18px;
+  background:repeating-linear-gradient(45deg,#ece7dc,#ece7dc 12px,#e3ddd0 12px,#e3ddd0 24px);
+}
+.blog-card .blog-cat{font-size:11px;margin-bottom:10px}
+.blog-card h3{font-weight:600;font-size:20px;line-height:1.25;margin:0 0 10px}
+.blog-card h3 a:hover{color:var(--acc-d)}
+.blog-card .blog-meta{font-size:12px}
+
+@media (max-width:820px){
+  .blog-head{padding:40px 24px 28px}
+  .blog-featured{grid-template-columns:1fr}
+  .blog-featured-media{border-right:none;border-bottom:1px solid var(--ink);min-height:180px}
+  .blog-featured-body{padding:32px 24px}
+  .blog-grid{grid-template-columns:1fr}
+  .blog-card{border-right:none;border-bottom:1px solid var(--rule);padding:28px 24px 40px}
+  .blog-grid .blog-card:last-child{border-bottom:none}
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Blog Asymis - pentest web & sécurité applicative",
+  "url": "https://asymis.fr/blog/",
+  "description": "Articles sur le pentest web, la sécurité applicative et la protection des applications SaaS.",
+  "inLanguage": "fr-FR",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Asymis",
+    "url": "https://asymis.fr",
+    "founder": { "@type": "Person", "name": "Johan Brun" },
+    "identifier": { "@type": "PropertyValue", "propertyID": "SIRET", "value": "939 113 460 00017" }
+  },
+  "author": { "@type": "Person", "name": "Johan Brun" },
+  "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Les 5 failles d'autorisation présentes dans presque tous les SaaS",
+      "abstract": "IDOR, escalade horizontale, sur-permission des tokens… un tour des classiques et comment les tester.",
+      "url": "https://asymis.fr/blog/",
+      "author": { "@type": "Person", "name": "Johan Brun" },
+      "articleSection": "Pentest"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Multi-tenant : tester le cloisonnement client",
+      "url": "https://asymis.fr/blog/",
+      "author": { "@type": "Person", "name": "Johan Brun" },
+      "articleSection": "SaaS"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Sécuriser vos API : erreurs d'authentification courantes",
+      "url": "https://asymis.fr/blog/",
+      "author": { "@type": "Person", "name": "Johan Brun" },
+      "articleSection": "API"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Avant un pentest : bien préparer son scope call",
+      "url": "https://asymis.fr/blog/",
+      "author": { "@type": "Person", "name": "Johan Brun" },
+      "articleSection": "Méthode"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://asymis.fr/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asymis.fr/blog/" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<!-- ============================= NAV ============================= -->
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">Asymis</a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="nav-menu" aria-label="Navigation principale">
+      <a href="/prestations/">Prestations</a>
+      <a href="/methode/">Méthode</a>
+      <a href="/a-propos/">À propos</a>
+      <a class="nav-cta" href="/contact/">Prendre RDV →</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================= FIL D'ARIANE ============================= -->
+  <nav class="breadcrumb" aria-label="Fil d'Ariane">
+    <a href="/">Accueil</a> / <span class="here">Blog</span>
+  </nav>
+
+  <!-- ============================= EN-TÊTE ============================= -->
+  <div class="blog-head">
+    <h1>Blog - pentest web &amp; sécurité applicative</h1>
+    <div class="blog-filters" aria-label="Filtrer par catégorie">
+      <span class="filter is-active">Tous</span>
+      <a class="filter" href="/blog/">Pentest</a>
+      <a class="filter" href="/blog/">SaaS</a>
+      <a class="filter" href="/blog/">API</a>
+    </div>
+  </div>
+
+  <!-- ============================= ARTICLE À LA UNE ============================= -->
+  <article class="blog-featured">
+    <div class="blog-featured-media" aria-hidden="true">
+      <span>[ visuel article à la une ]</span>
+    </div>
+    <div class="blog-featured-body">
+      <div class="blog-cat">À la une · Pentest</div>
+      <h2><a href="/blog/">Les 5 failles d'autorisation présentes dans presque tous les SaaS</a></h2>
+      <p>IDOR, escalade horizontale, sur-permission des tokens… un tour des classiques et comment les tester.</p>
+      <div class="blog-meta">12 min · Juin 2026</div>
+    </div>
+  </article>
+
+  <!-- ============================= GRILLE D'ARTICLES ============================= -->
+  <section class="blog-grid" aria-label="Derniers articles">
+    <article class="blog-card">
+      <div class="blog-card-media" aria-hidden="true"></div>
+      <div class="blog-cat">SaaS</div>
+      <h3><a href="/blog/">Multi-tenant : tester le cloisonnement client</a></h3>
+      <div class="blog-meta">8 min</div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-card-media" aria-hidden="true"></div>
+      <div class="blog-cat">API</div>
+      <h3><a href="/blog/">Sécuriser vos API : erreurs d'authentification courantes</a></h3>
+      <div class="blog-meta">10 min</div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-card-media" aria-hidden="true"></div>
+      <div class="blog-cat">Méthode</div>
+      <h3><a href="/blog/">Avant un pentest : bien préparer son scope call</a></h3>
+      <div class="blog-meta">6 min</div>
+    </article>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer">
+  <div class="footer-cols">
+    <div class="footer-col">
+      <div class="footer-title">Prestations</div>
+      <a href="/prestations/pentest-web-api/">Pentest web &amp; API</a>
+      <a href="/prestations/appsec-externalisee/">AppSec externalisée SaaS</a>
+      <a href="/prestations/mid-hack/">Mid'Hack - formation</a>
+      <a href="/prestations/audit-sur-mesure/">Audit sur mesure</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-title">En savoir plus</div>
+      <a href="/methode/">Ma méthode</a>
+      <a href="/a-propos/">À propos</a>
+      <a href="/contact/">Contact / RDV</a>
+      <a href="/mentions-legales/">Mentions légales</a>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <span>Asymis - Johan BRUN · Basé à Nantes</span>
+    <span>SIRET 939 113 460 00017</span>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
